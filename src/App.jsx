@@ -226,7 +226,7 @@ export default function App() {
 
   const handleAdminLogin = (e) => {
     e.preventDefault();
-    if (adminPassInput.toLowerCase() === 'admin' || adminPassInput === '1234') {
+    if (adminPassInput.toLowerCase() === 'Greg' || adminPassInput === '1113') {
       setIsAdmin(true);
       setShowAdminModal(false);
       setAdminPassInput('');
@@ -882,7 +882,7 @@ export default function App() {
               
               <input
                 type="password"
-                placeholder="PASSWORD (DEFAULT: admin)"
+                placeholder="PASSWORD"
                 value={adminPassInput}
                 onChange={e => setAdminPassInput(e.target.value)}
                 style={{
